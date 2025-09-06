@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novos Reis Rec</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#topo"><img src="assets/imagens/logo-novos-reis.png" alt="Logo Novos Reis"></a>
+      </div>
+
+      <!-- Botão hamburguer -->
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="https://www.palcomp3.com.br/NovosReis_rec/" target="_blank">Músicas</a></li>
+        <li><a href="#loja">Loja</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section id="topo" class="hero">
+    <div class="hero-content">
+      <h2>BEM-VINDOS À BANCA NOVOS REIS</h2>
+      <p>Hip hop de Nova Friburgo/RJ representando a cena com atitude e verdade.</p>
+      <a href="https://www.palcomp3.com.br/NovosReis_rec/" target="_blank" class="btn">Ouça Nossas Músicas</a>
+    </div>
+  </section>
+
+  <!-- Integrantes -->
+  <section class="ads">
+    <h2 class="section-title">Integrantes</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="assets/imagens/jet.jpeg" alt="JETIM">
+        <h3>JETIM</h3>
+        <p>Voz</p>
+        <a href="https://www.palcomp3.com.br/NovosReis_rec" target="_blank" class="btn">Ouça</a>
+      </div>
+      <div class="card">
+        <img src="assets/imagens/neguin.png" alt="NEGU!NMC">
+        <h3>NEGU!NMC</h3>
+        <p>Voz</p>
+        <a href="https://www.palcomp3.com.br/NovosReis_rec" target="_blank" class="btn">Ouça</a>
+      </div>
+      <div class="card">
+        <img src="assets/imagens/lv.png" alt="Lv$smoke">
+        <h3>Lv$smoke</h3>
+        <p>Voz</p>
+        <a href="https://www.palcomp3.com.br/NovosReis_rec" target="_blank" class="btn">Ouça</a>
+      </div>
+      <div class="card">
+        <img src="assets/imagens/ch.png" alt="CH Predestined">
+        <h3>CH Predestined</h3>
+        <p>Voz</p>
+        <a href="https://www.palcomp3.com.br/NovosReis_rec" target="_blank" class="btn">Ouça</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loja -->
+  <section id="loja" class="section">
+    <h2 class="section-title">Loja</h2>
+    <p class="section-subtitle">
+      Produtos oficiais chegam em breve. Cadastre seu e-mail para ser avisado no lançamento.
+    </p>
+    <div class="grid">
+      <div class="card coming-soon">
+        <img src="assets/imagens/Novos.png" alt="Camiseta">
+        <h3>Camiseta Oficial</h3>
+        <p>Primeira coleção da banca Novos Reis.</p>
+        <a href="#" class="btn btn-disabled" disabled>Em breve</a>
+      </div>
+      <div class="card coming-soon">
+        <img src="assets/imagens/Novos.png" alt="Boné">
+        <h3>Boné Personalizado</h3>
+        <p>Drop limitado, fique ligado!</p>
+        <a href="#" class="btn btn-disabled" disabled>Em breve</a>
+      </div>
+    </div>
+
+    <!-- Mini formulário Avise-me Loja -->
+    <form id="avise-me" class="mini-form"
+          action="https://formsubmit.co/contatonovosreis@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Cadastro - Avise-me (Loja Novos Reis)">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="origem" value="Form Avise-me Loja">
+
+      <label for="avise_email">Quer ser avisado no lançamento?</label>
+      <div class="mini-form-row">
+        <input type="email" id="avise_email" name="email" placeholder="Seu e-mail" required>
+        <button type="submit" class="btn">Quero ser avisado</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Eventos -->
+  <section id="eventos" class="section">
+  <h2 class="section-title">Próximos Eventos</h2>
+  <p class="section-subtitle">Ainda não temos shows marcados, mas você pode receber novidades!</p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="assets/imagens/live.png" alt="Live Session">
+        <h3>Live Session – Twitch</h3>
+        <p>Apresentação da banca com faixas e improvisos.</p>
+      </div>
+      <div class="card">
+        <img src="assets/imagens/logo-novos-reis.png" alt="Convide para evento">
+        <h3>Quer a banca no seu evento online/presencial?</h3>
+        <p>Cypher, showcase ou entrevista. Fale com a gente!</p>
+        <div class="btn-row">
+          <a class="btn" target="_blank"
+             href="https://www.instagram.com/novosreis_rec">
+             Instagram
+          </a>
+          <a class="btn btn-outline" href="mailto:contatonovosreis@gmail.com?subject=Evento%20online%20-%20Novos%20Reis&body=Fala%20banca!%20Tenho%20interesse%20em%20um%20evento%20online.">
+            E-mail
+          </a>
+        </div>
+      </div>
+    </div>
+
+     <!-- Mini Form Avise-me -->
+  <form id="event-form" action="https://formsubmit.co/SEU_EMAIL_AQUI" method="POST" class="mini-form">
+    <label for="event-email">Digite seu e-mail para receber o link da live :</label>
+    <div class="mini-form-row">
+      <input type="email" id="event-email" name="email" placeholder="Seu e-mail" required>
+      <button type="submit" class="btn">Quero receber o link</button>
+    </div>
+    <input type="hidden" name="_subject" value="Novo cadastro para eventos!">
+    <input type="hidden" name="_captcha" value="false">
+  </form>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section">
+    <h2 class="section-title">Contato</h2>
+    <form class="contact-form" id="form" action="https://formsubmit.co/contatonovosreis@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 Novos Reis - Todos os direitos reservados</p>
+    <div class="social-links">
+      <a href="https://open.spotify.com/intl-pt/artist/6pVlQpQtz2cRdsk2FYl7ps?si=eJOr9V9eTTyeWIJ7C3S05A" target="_blank">Spotify</a>
+      <a href="https://www.instagram.com/novosreis_rec" target="_blank">Instagram</a>
+      <a href="https://www.tiktok.com/@novosreis_rec" target="_blank">TikTok</a>
+      <a href="https://www.youtube.com/@NovosReis" target="_blank">YouTube</a>
+      <a href="https://www.palcomp3.com.br/NovosReis_rec" target="_blank">Palco MP3</a>
+    </div>
+  </footer>
+
+  <!-- Popup de aviso -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span id="popup-close">&times;</span>
+      <h3>✅ Mensagem enviada!</h3>
+      <p>Obrigado por entrar em contato com a equipe <strong>Novos Reis</strong>. Em breve retornaremos!</p>
+      <button id="popup-btn">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
